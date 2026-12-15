@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Official Plugins Batch Update",
+    "description": "Adds a one-click batch update button next to Refresh on the official Plugins page, reusing official version check results with selectable checkboxes and sequential updates."
+  }
+}

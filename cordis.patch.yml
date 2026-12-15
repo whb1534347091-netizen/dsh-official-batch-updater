@@ -1,0 +1,4 @@
+- insert:
+    - id: official-batch-updater
+      name: 'dsh-official-batch-updater'
+      config: {}
